@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="鋒兄 AI 個人資訊管理工作台，整合訂閱、食品、筆記、媒體、銀行與日常工具。"
+    />
+    <title>鋒兄 AI Console</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c99027'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-family='sans-serif' font-weight='900' fill='%23fffaf0'%3E%E9%8B%92%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="rail" aria-label="主要導覽">
+        <a class="mark" href="#home" aria-label="鋒兄首頁">
+          <span>鋒</span>
+        </a>
+        <button class="theme-toggle" type="button" aria-label="切換主題">
+          <span class="icon sun" aria-hidden="true"></span>
+        </button>
+        <nav class="rail-nav">
+          <a class="nav-item active" href="#home" data-section="home">
+            <span class="nav-icon">⌂</span>
+            <span>鋒兄首頁</span>
+          </a>
+          <a class="nav-item" href="#dashboard" data-section="dashboard">
+            <span class="nav-icon">▥</span>
+            <span>鋒兄儀表</span>
+          </a>
+          <a class="nav-item" href="#subscription" data-section="subscription">
+            <span class="nav-icon">▤</span>
+            <span>鋒兄訂閱</span>
+          </a>
+          <a class="nav-item" href="#pantry" data-section="pantry">
+            <span class="nav-icon">◈</span>
+            <span>鋒兄食品</span>
+          </a>
+          <a class="nav-item" href="#notes" data-section="notes">
+            <span class="nav-icon">✎</span>
+            <span>鋒兄筆記</span>
+          </a>
+          <a class="nav-item" href="#media" data-section="media">
+            <span class="nav-icon">▷</span>
+            <span>圖片影音</span>
+          </a>
+          <a class="nav-item" href="#bank" data-section="bank">
+            <span class="nav-icon">▣</span>
+            <span>鋒兄銀行</span>
+          </a>
+          <a class="nav-item" href="#tools" data-section="tools">
+            <span class="nav-icon">⚙</span>
+            <span>鋒兄工具</span>
+          </a>
+        </nav>
+      </aside>
+
+      <header class="mobile-topbar">
+        <a class="mobile-mark" href="#home">鋒兄 AI</a>
+        <button class="menu-toggle" type="button" aria-label="開啟選單">Menu</button>
+      </header>
+
+      <main class="workspace" id="home">
+        <section class="status-strip" aria-label="即時提醒">
+          <div class="status-card warning">
+            <strong>請入睡</strong>
+            <span>00:00 - 02:59</span>
+          </div>
+          <div class="status-card market">
+            <strong>金融指標創新高</strong>
+            <span>KOSPI Index 7,493.18 已達新高，請對錢包來源讀數值。</span>
+          </div>
+        </section>
+
+        <section class="surface">
+          <div>
+            <p class="eyebrow">Active Surface</p>
+            <h1>鋒兄首頁</h1>
+          </div>
+          <div class="surface-pills" aria-label="今日狀態">
+            <span><small>Today</small>5月16日 星期六</span>
+            <span><small>Modules</small>16 個模組</span>
+          </div>
+        </section>
+
+        <section class="console-view" aria-labelledby="console-title">
+          <div class="console-head">
+            <p class="eyebrow">Console View</p>
+            <h2 id="console-title">用科技編輯風，重新整理日常管理介面。</h2>
+          </div>
+
+          <div class="terminal-banner" aria-label="Feng Bro ASCII welcome">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <b>Feng Bro / Home Signal</b>
+            </div>
+            <pre>███████╗███████╗███╗   ██╗ ██████╗     ██████╗ ██████╗  ██████╗
+██╔════╝██╔════╝████╗  ██║██╔════╝     ██╔══██╗██╔══██╗██╔═══██╗
+█████╗  █████╗  ██╔██╗ ██║██║  ███╗    ██████╔╝██████╔╝██║   ██║
+██╔══╝  ██╔══╝  ██║╚██╗██║██║   ██║    ██╔══██╗██╔══██╗██║   ██║
+██║     ███████╗██║ ╚████║╚██████╔╝    ██████╔╝██║  ██║╚██████╔╝
+╚═╝     ╚══════╝╚═╝  ╚═══╝ ╚═════╝     ╚═════╝ ╚═╝  ╚═╝ ╚═════╝</pre>
+          </div>
+
+          <div class="hero-grid">
+            <article class="intro-panel">
+              <p class="eyebrow">2026 Interface Direction</p>
+              <h3>一個可以掃讀、追蹤、決策的個人 AI 中控台。</h3>
+              <p>
+                把訂閱費用、食品期限、影音素材、筆記、銀行與比價工具放回同一個資訊節奏裡，
+                讓每天需要看的事快速浮上來。
+              </p>
+              <div class="hero-actions">
+                <a class="primary-action" href="#dashboard">打開總覽</a>
+                <a class="secondary-action" href="#subscription">前往訂閱管理</a>
+              </div>
+            </article>
+
+            <article class="build-card">
+              <div class="build-icon">鋒</div>
+              <h3>本網站建置</h3>
+              <ul>
+                <li><span>網頁部署</span><strong>GitHub Pages</strong></li>
+                <li><span>前端架構</span><strong>HTML / CSS / JavaScript</strong></li>
+                <li><span>設計語言</span><strong>AI Editorial Console</strong></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="brief-panel" id="dashboard" aria-labelledby="brief-title">
+          <p class="eyebrow">Issue Brief</p>
+          <h2 id="brief-title">今天最重要的三個入口</h2>
+          <div class="brief-list">
+            <article>
+              <span>01</span>
+              <h3>總覽</h3>
+              <p>快速掌握近期訂閱、食品期限與整體管理壓力。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>訂閱管理</h3>
+              <p>整理平台費用、付款時間與續訂節奏。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>鋒兄食品</h3>
+              <p>追蹤數量、期限與補貨優先順序。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="metrics-band" aria-label="系統統計">
+          <div><strong>02</strong><span>核心任務模組</span></div>
+          <div><strong>15+</strong><span>資料與工具入口</span></div>
+          <div><strong>24/7</strong><span>隨時可檢視狀態</span></div>
+        </section>
+
+        <section class="module-grid" aria-label="功能模組">
+          <article class="module-card accent-blue" id="subscription">
+            <p class="eyebrow">Subscription</p>
+            <h2>訂閱</h2>
+            <p>以付款週期、價格與提醒節點為主軸，像編輯排版一樣統整每一樣先扣款。</p>
+            <button type="button" data-toast="訂閱管理已準備好">查看訂閱</button>
+          </article>
+          <article class="module-card accent-green" id="pantry">
+            <p class="eyebrow">Pantry</p>
+            <h2>食品</h2>
+            <p>聚焦保存期限、補貨優先級與庫存壓力，讓日常判斷更快。</p>
+            <button type="button" data-toast="食品庫存已準備好">檢視食品</button>
+          </article>
+          <article class="module-card" id="notes">
+            <p class="eyebrow">Notes</p>
+            <h2>筆記 / 常用連結</h2>
+            <p>把想法、常用網站與設定入口維持在同一套視覺母語。</p>
+          </article>
+          <article class="module-card" id="media">
+            <p class="eyebrow">Media</p>
+            <h2>圖片 / 影片 / 音樂</h2>
+            <p>多媒體資料也使用相同的維護節奏，不再像不同年代拼出的頁面。</p>
+          </article>
+          <article class="module-card" id="bank">
+            <p class="eyebrow">Finance</p>
+            <h2>銀行與電子票證</h2>
+            <p>金融資料以冷靜、可掃讀的方式呈現，方便每天做小型檢查。</p>
+          </article>
+          <article class="module-card" id="tools">
+            <p class="eyebrow">Tools</p>
+            <h2>工具與比價</h2>
+            <p>比價、設定與例行工作集中在一個清楚的操作視圖裡。</p>
+          </article>
+        </section>
+      </main>
+
+      <button class="voice-button" type="button" aria-label="開啟語音輸入">
+        <span></span>
+        Voice
+      </button>
+      <div class="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
