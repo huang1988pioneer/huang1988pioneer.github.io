@@ -1,5 +1,5 @@
 # huang1988pioneer.github.io
 
-鋒兄 AI Console 靜態網站，參考 Appwrite / Supabase 版本的資訊工作台風格製作。
+高考三級資訊處理榜首鋒兄個人品牌網站。
 
-直接開啟 `index.html` 即可預覽，也可部署到 GitHub Pages。
+主視覺使用 `assets/hero-upload.png`，備援視覺為 `assets/hero-basketball.svg`。頁面包含榜首戰報、KOSPI 目標價監視、備考方法與資訊處理能力整理。

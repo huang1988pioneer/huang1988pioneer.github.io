@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1792" height="1024" viewBox="0 0 1792 1024" role="img" aria-labelledby="title desc">
+  <title id="title">高考三級資訊處理榜首鋒兄籃球主視覺</title>
+  <desc id="desc">深色籃球場氛圍、籃框、籃球員剪影與高考三級資訊處理榜首鋒兄文字。</desc>
+  <defs>
+    <radialGradient id="sky" cx="76%" cy="28%" r="72%">
+      <stop offset="0" stop-color="#13718b"/>
+      <stop offset=".42" stop-color="#0b3340"/>
+      <stop offset="1" stop-color="#02080b"/>
+    </radialGradient>
+    <linearGradient id="board" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#878a82"/>
+      <stop offset=".52" stop-color="#343a38"/>
+      <stop offset="1" stop-color="#111719"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8dd6a"/>
+      <stop offset=".35" stop-color="#efb83e"/>
+      <stop offset="1" stop-color="#b06d1d"/>
+    </linearGradient>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency=".018 .06" numOctaves="3" seed="8"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <rect width="1792" height="1024" fill="url(#sky)"/>
+  <g opacity=".32">
+    <path d="M-70 740C280 600 452 688 738 520c276-162 532-214 1126-94" fill="none" stroke="#4db8c8" stroke-width="52"/>
+    <path d="M-32 230c322-60 494 18 730-86 238-105 644-154 1130 46" fill="none" stroke="#071316" stroke-width="92"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M158 90 826 0 768 470 90 420Z" fill="url(#board)" stroke="#111" stroke-width="16"/>
+    <path d="M232 154 738 88 706 386 188 356Z" fill="none" stroke="#c8c5b7" stroke-width="8" opacity=".24"/>
+    <path d="M643 250 905 402" stroke="#1b2020" stroke-width="30"/>
+    <path d="M534 472 416 1030" stroke="#121918" stroke-width="22"/>
+    <path d="M274 438 108 1052" stroke="#121918" stroke-width="20"/>
+  </g>
+
+  <g transform="translate(752 496)" filter="url(#shadow)">
+    <ellipse cx="182" cy="26" rx="184" ry="38" fill="none" stroke="#a4421f" stroke-width="12"/>
+    <ellipse cx="182" cy="26" rx="176" ry="28" fill="none" stroke="#df6b32" stroke-width="7"/>
+    <path d="M30 42c50 254 252 254 306 0" fill="none" stroke="#111" stroke-width="8" opacity=".86"/>
+    <g stroke="#151515" stroke-width="4" opacity=".72">
+      <path d="M66 50c22 202 42 232 80 252M130 54c7 208 10 238 14 266M198 54c-6 200-8 234-12 266M266 51c-18 202-38 235-70 252"/>
+      <path d="M56 128c82 26 186 26 276 0M78 210c70 30 158 30 242 0"/>
+    </g>
+  </g>
+
+  <g transform="translate(1156 164)" filter="url(#shadow)">
+    <path d="M122 132c52 84 64 172 62 256l-96 4c4-78-2-142-46-216Z" fill="#c47a42"/>
+    <path d="M126 404c130 12 218 102 254 228l-106 42c-28-72-74-112-150-128Z" fill="#07192b"/>
+    <path d="M112 402c-76 104-112 202-96 332l116 2c-10-88 22-160 82-236Z" fill="#0c1721"/>
+    <path d="M54 262c80 34 168 38 272 10 36 82 50 180 42 294-118 30-226 24-326-18-8-102-6-196 12-286Z" fill="#07182a"/>
+    <circle cx="172" cy="160" r="74" fill="#c6804e"/>
+    <path d="M110 150c38 24 86 22 138-2" fill="none" stroke="#151515" stroke-width="8" opacity=".42"/>
+    <circle cx="146" cy="154" r="8" fill="#080b0b"/>
+    <circle cx="196" cy="151" r="8" fill="#080b0b"/>
+    <path d="M134 122c16-6 30-6 44 0M188 120c18-7 34-7 50-1" fill="none" stroke="#0d0d0d" stroke-width="6"/>
+    <path d="M120 178c34 22 68 20 102-4" fill="none" stroke="#41210f" stroke-width="7"/>
+    <path d="M246 80c76-70 126-72 152-4 18 46 8 98-28 158" fill="none" stroke="#c47a42" stroke-width="34" stroke-linecap="round"/>
+    <circle cx="392" cy="66" r="70" fill="#b95a25" stroke="#5b250e" stroke-width="7"/>
+    <path d="M322 70c44-12 90-10 140 10M366 6c-8 42-8 82 2 122M424 16c-36 30-62 62-78 104M330 35c36 36 74 62 118 78" fill="none" stroke="#441708" stroke-width="6"/>
+    <path d="M386 278c58 90 96 180 112 270" fill="none" stroke="#c47a42" stroke-width="40" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <text x="86" y="238" fill="#fff" font-size="124" font-family="KaiTi, DFKai-SB, serif" font-weight="900" transform="rotate(-4 86 238)">高考三級</text>
+    <text x="96" y="390" fill="#fff" font-size="112" font-family="KaiTi, DFKai-SB, serif" font-weight="900" transform="rotate(-3 96 390)">資訊處理榜首</text>
+    <text x="250" y="720" fill="url(#gold)" font-size="250" font-family="KaiTi, DFKai-SB, serif" font-weight="900" transform="rotate(-5 250 720)">鋒兄</text>
+    <path d="M178 784c230-42 424-78 712-104" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M118 830c266-72 568-94 846-142" stroke="#c07b21" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g opacity=".9">
+    <circle cx="96" cy="658" r="3" fill="#f7c854"/>
+    <circle cx="164" cy="704" r="4" fill="#f7c854"/>
+    <circle cx="315" cy="816" r="3" fill="#f7c854"/>
+    <circle cx="520" cy="756" r="5" fill="#f7c854"/>
+    <circle cx="1018" cy="206" r="3" fill="#fff"/>
+    <circle cx="1118" cy="112" r="2" fill="#fff"/>
+  </g>
+
+  <rect width="1792" height="1024" fill="none" stroke="rgba(246,201,85,.28)" stroke-width="2"/>
+</svg>
